@@ -15,7 +15,7 @@
 
 **Collection Product Card**  
 ✔️ Collection Product Image  
-✔️ Collection Product Card. 
+✔️ Collection Product Card  
 ✔️ Loading Card  
 ✔️ Slider  
 
