@@ -2,7 +2,7 @@
 
 **General**  
 ✔️ [Animated Value](https://github.com/studio-otto/shop-base-components/wiki/Animated-Value)  
-✔️ Announcement Bar  
+✔️ [Announcement Bar](https://github.com/studio-otto/shop-base-components/wiki/Announcement-Bar)  
 ✔️ Cookie Consent  
 ✔️ [Klaviyo Subscribe](https://github.com/studio-otto/shop-base-components/wiki/Klaviyo-Subscribe)  
 ✔️ Lazy Image  
