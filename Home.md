@@ -4,7 +4,7 @@
 ✔️ [Animated Value](https://github.com/studio-otto/shop-base-components/wiki/Animated-Value)  
 ✔️ Announcement Bar  
 ✔️ Cookie Consent  
-✔️ Klaviyo Subscribe  
+✔️ [Klaviyo Subscribe](https://github.com/studio-otto/shop-base-components/wiki/Klaviyo-Subscribe)  
 ✔️ Lazy Image  
 ✔️ Modal  
 ✖️ Animated Number
