@@ -1,7 +1,7 @@
 ### Component List
 
 **General**  
-✔️ Animated Value  
+✔️ [Animated Value](https://github.com/studio-otto/shop-base-components/wiki/Animated-Value)
 ✔️ Announcement Bar  
 ✔️ Cookie Consent  
 ✔️ Klaviyo Subscribe  
