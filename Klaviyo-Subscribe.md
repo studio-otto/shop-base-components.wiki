@@ -1,9 +1,9 @@
 ### Params
-**klaviyo-id**
-STRING
-_Klaviyo List ID found at List > Settings_
+**klaviyo-id**  
+STRING  
+_Klaviyo List ID found at List > Settings_  
 
-**submit-text**
+**submit-text**  
 STRING
 
 
